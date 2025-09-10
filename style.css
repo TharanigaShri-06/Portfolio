@@ -1,0 +1,140 @@
+.top{
+    border: 2px solid white;
+    display: flex;
+    justify-content: space-between;
+    padding:0 50px;
+    align-items: center;
+    
+}
+.nav{
+    border:2px solid white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    height:40px;
+    width: 400px;
+}
+
+.pic{
+    height:-20px;
+    padding:0 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items:flex-start;
+}
+
+
+
+.sec{
+    padding:10px 20px;
+     border:2px solid white;
+     margin:20px;
+     display: flex;
+    justify-content: space-between;
+}
+.new{
+     border:2px solid white;
+}
+.topic{
+    border:2px solid white;
+    align-items: center;
+    height:300px;
+    justify-content: space-between;
+
+}
+.ski{
+    border:2px solid white;
+    height:200px;
+    width: 1300px;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: center;
+
+}
+.abt{
+    border:2px solid white;
+    margin: 100px;
+    width:2000px;
+}
+
+
+.ct{
+    border:2px solid white;
+    text-align:top;
+    width: 300px;
+    height:200px;
+
+}
+.qt{
+    border:2px solid white;
+    text-align:top;
+    width: 300px;
+    height:200px;
+}
+.tm{
+    border:2px solid white;
+    text-align:top;
+    width: 300px;
+    height:200px;
+}
+.abt{
+    border:2px solid white;
+   margin: 50px;
+   width:1400px;
+   height:150px;
+   text-align: center;
+}
+.para{
+    
+    border:2px solid white;
+    width: 1300px;
+    text-align:center;    
+}
+.project{
+    border: 2px solid gray;
+}
+.class{
+    border: 2px solid white;
+    display:flex;
+    justify-content: space-around;
+     
+}
+.c1{
+    border:2px solid wheat;
+    width:250px;
+    border-radius: 5px 5px 5px 5px;
+
+    
+}
+.test{
+    border:20px solid aquamarine;
+    height:200px;
+    margin:20px ;
+
+    
+}
+.tp{
+    border:2px solid white;
+    width:1400px;
+    height:100px;
+    text-align:center;
+    
+}
+.contact{
+    border:2px solid white;
+}
+.info{
+     border:2px solid white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.icon{
+    border:2px solid white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100px;
+}
